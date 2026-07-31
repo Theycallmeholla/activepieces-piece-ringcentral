@@ -1,5 +1,5 @@
 {
-  "name": "activepieces-piece-ringcentral",
+  "name": "@theycallmeholla/activepieces-piece-ringcentral",
   "version": "0.1.0",
   "description": "RingCentral piece for Activepieces: SMS, Team Messaging, and custom API calls.",
   "type": "commonjs",

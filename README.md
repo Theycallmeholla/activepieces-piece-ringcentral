@@ -24,7 +24,7 @@ the connection.
 Platform admin → Pieces → install from the npm registry:
 
 ```
-activepieces-piece-ringcentral
+@theycallmeholla/activepieces-piece-ringcentral
 ```
 
 ## The "From" dropdown
